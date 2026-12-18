@@ -1,0 +1,3 @@
+﻿group,phase,images,people,usable_references,common_images,comparisons,before_max,after_max,before_mae,after_mae,before_ge9,after_ge9,improved,worse,flagged_images
+other3,unseen_second_view,63,63,50,47,140,9.587082137848217,4.959385869573406,1.0850340550255306,0.8886506007516759,3,0,4,0,
+other6,unseen_second_view,64,64,60,54,160,17.302335428374153,17.302335428374153,3.858696840028048,3.858696840028048,34,34,0,0,

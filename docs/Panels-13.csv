@@ -1,0 +1,17 @@
+﻿panel,group,status,previous_error,error,reference_sensitivity
+cureus-C,development,dial_projection,12.614573537781972,4.981204812342504,4.6
+cureus-D,development,dial_projection,0.5595226028861005,0.5595226028861005,4.5
+peerj-D,development,dial_projection,1.1880921947526677,1.1880921947526677,6.7
+peerj-E,development,dial_projection,0.5459813817878256,0.5459813817878256,5.5
+peerj-F,development,dial_projection,11.969383739967611,7.784314086448852,9.7
+oman-R,development,dial_projection,16.378722282814778,0.7388896975434349,3.1
+oman-U,development,dial_projection,12.057589737833865,3.5451942167152666,2.6
+dem-R,development,dial_projection,1.2804054530292035,1.2804054530292035,6.6
+dem-N,development,dial_projection,2.1665962435486352,2.1665962435486352,3.6
+dem-U,development,dial_projection,1.2699309869064663,1.2699309869064663,4.0
+bmc-1,new,dial_projection,1.7086460137786865,1.7086460137786865,2.4
+bmc-2,new,dial_projection,4.498788488451794,4.498788488451794,2.4
+aptis-C,new,missing,,,
+aptis-D,new,missing,,,
+jia-C,new,missing,,,
+jia-D,new,clinical_caption_side_inferred,5.590198468096176,5.590198468096176,

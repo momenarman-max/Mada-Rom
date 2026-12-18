@@ -1,0 +1,48 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>مدى | نتائج تدريب قياس الزوايا</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15363b;background:#f7f8f5;font:16px/1.7 "Segoe UI",Tahoma,Arial,sans-serif}main{max-width:1030px;padding:25px clamp(16px,4vw,40px) 45px;margin:auto}header,section,.pair,.bar{display:flex;align-items:center;gap:16px}header{justify-content:space-between;border-bottom:1px solid #b7ccc7;padding-bottom:15px;font-size:14px;color:#406568}header b{font-size:25px;color:#04594d}h1{font-size:clamp(24px,4.4vw,37px);line-height:1.45;margin:25px 0 6px}p{margin:6px 0 15px}label{flex:1;color:#315559;font-size:14px}select{display:block;padding:9px;width:100%;min-width:0;background:white;border:1px solid #93afab;border-radius:7px;color:#133f43;font:600 16px/1.6 "Segoe UI",Tahoma,sans-serif;margin-top:4px}select:focus-visible{outline:3px solid #09806c}section{padding:18px 0 8px}label:first-child{flex:1.7}.note{color:#635039;border-inline-start:3px solid #b99052;padding-inline-start:12px;font-size:15px}.surface{background:white;border:1px solid #d4e1dc;border-radius:14px;padding:clamp(13px,3vw,24px)}.pair{justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #dde8e4;gap:3px;font-size:15px;padding-bottom:14px}.pair b{color:#10564d;font-size:20px}h2{font-size:19px;margin:18px 0 10px}bdi{font-variant-numeric:tabular-nums}.bar{margin:10px 0;gap:9px}.bar span{width:106px;font-size:14px}.bar i{height:14px;flex:1;border-radius:2px;background:#edf1ef;position:relative;display:block;direction:ltr}.bar em{display:block;height:100%;border-radius:2px;background:#4b727b}.bar i:after{content:"";position:absolute;top:-4px;bottom:-4px;left:var(--goal);border-left:2px dashed #b9532c}.bar bdi{font-weight:600;min-width:70px;text-align:right}.bar:last-child em{background:#0b7965}.bar:nth-child(2) em{background:#908557}.muted,footer{font-size:14px;color:#456466}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:center;padding:8px 4px;border-bottom:1px solid #dce6e2;font-variant-numeric:tabular-nums}th:first-child{text-align:right}thead{background:#eef4f1}.bad{color:#a3371f;font-weight:bold}#outcome{background:#f4ede5;color:#793e24;padding:12px;margin-top:15px;border-radius:7px}footer{margin-top:18px}a{color:#056655}summary{cursor:pointer}details{padding-top:14px}
+@media(max-width:640px){section{display:block}label{display:block;margin-bottom:12px}header{font-size:12px}main{padding:16px 12px 30px}.bar span{width:76px}.bar bdi{min-width:57px;font-size:14px}table{font-size:13px}td,th{padding:7px 2px}h2{font-size:17px}.pair b{font-size:17px}}@media print{body{background:white}main{padding:0}select{border:0}header,footer{font-size:11px}tr{break-inside:avoid}.bar i{print-color-adjust:exact}}
+</style>
+<main><header><b>مدى</b><span>تجربة التدريب ١٠ &nbsp; / &nbsp; ١٧ كانون الأول ٢٠٢٦</span></header>
+<h1>هل تحسّنت كل قراءة؟</h1>
+<p>لم ينجح أي نموذج على كل المجموعات. بقي الإصدار التاسع على الموقع. يعرض التقرير المقارنات التي تتوفر فيها قراءة سابقة ومرجع مستقل معًا.</p>
+<section>
+<label>مجموعة الاختبار<select id="group"></select></label>
+<label>الموضع في القراءات المشتركة<select id="joint"></select></label>
+</section>
+<p id="notes" class="note"></p>
+<div class="surface" aria-live="polite">
+<div class="pair"><b id="coverage"></b><span id="missing"></span></div>
+<h2>أكبر خطأ بالدرجات</h2><div id="chart"></div>
+<div class="muted">يشير الخط المتقطّع إلى 9°. الهدف أن يكون الخطأ أقل منه في كل قراءة.</div>
+<h2 id="count">القراءات المشتركة</h2>
+<table><thead id="head"></thead><tbody id="body"></tbody></table>
+<div id="outcome"></div>
+<details><summary>كيف أقرأ المقارنة؟</summary><p>يستخدم التقدير المباشر القيمة التي تعلّمها النموذج. يُبقي التعديل المحافظ القراءة السابقة إذا لم تتفق التقديرات على ضرورة تغييرها. تحسب الأداة التراجع إذا زاد خطأ القراءة ولو انخفض المتوسط. تتغير إحصاءات الجدول عند اختيار مفصل، وتبقى التغطية في الأعلى للمجموعة كلها.</p><p>تعتمد فروق الحساسات على القيمة المطلقة للفرق بين الزاويتين بإشارتيهما. على صور اليد ذات المراجع ثنائية الأبعاد يُقاس أقصر قوس. تُقرّب القيم بعد المقارنة. قد تعرض الصفحة نتائج عدة مفاصل من الإطار نفسه.</p></details>
+</div><footer>يعمل التقرير محليًا دون كاميرا. المراجع من UmeTrack وBrainCo وVIDIMU وEHWGesture وFreiHAND. يشرح ملف Angle-Study-10.md مصدر كل مرجع وحدوده. لا تقيس هذه الاختبارات الاتفاق السريري مع الجونيوميتر.</footer></main>
+<script>
+const groups=INSERT_DATA;
+const el=id=>document.getElementById(id);
+const names={0:"كل القراءات",11:"محور الدوران",17:"الإبهام MCP",19:"الإبهام IP"};
+["السبابة","الوسطى","البنصر","الخنصر"].forEach((name,i)=>{["MCP","PIP","DIP"].forEach((j,n)=>{names[21+6*i+2*n]=name+" "+j;});});
+const title={v9:"الإصدار ٩",direct:"مباشر",guard:"محافظ"};
+const deg=v=>v.toFixed(2)+"°";
+function render(){
+ const g=groups[+el("group").value],d=g.data[el("joint").value], keys=Object.keys(d);
+ el("notes").textContent=g.notes;
+ el("coverage").textContent=g.observed+" قراءة مشتركة من "+g.attempts+" محاولة";
+ el("missing").textContent="لم تصدر قراءة سابقة في "+(g.attempts-g.observed)+" محاولة";
+ el("count").textContent="المقارنة على "+d.v9.n+" قراءة";
+ const scale=Math.max(12,...keys.map(k=>d[k].maximum))*1.05;
+ el("chart").innerHTML=keys.map(k=>'<div class="bar"><span>'+title[k]+'</span><i style="--goal:'+900/scale+'%"><em style="width:'+100*d[k].maximum/scale+'%"></em></i><bdi dir="ltr">'+deg(d[k].maximum)+'</bdi></div>').join("");
+ el("head").innerHTML="<tr><th>المؤشر</th>"+keys.map(k=>"<th>"+title[k]+"</th>").join("")+"</tr>";
+ el("body").innerHTML=[["متوسط الخطأ","mean"],["الوسيط","median"],["المئين ٩٥","p95"],["أقل من 9°","below9"],["تحسّنت","better"],["لم تتغيّر","same"],["تراجعت","worse"]].map(([label,m],j)=>'<tr><th scope="row">'+label+'</th>'+keys.map(k=>'<td dir="ltr" class="'+(m==="worse"&&d[k][m]?"bad":"")+'">'+(j<3?deg(d[k][m]):j>=4&&k==="v9"?"—":d[k][m])+'</td>').join("")+"</tr>").join("");
+ const a=d.guard;
+ el("outcome").textContent=a.maximum>=9?"في هذه المجموعة بقي خطأ قراءة واحدة على الأقل عند 9° أو أكثر بعد التعديل المحافظ.":a.worse?"تراجعت بعض القراءات رغم انخفاض أكبر خطأ عن 9°.":"حقّق التعديل المحافظ الشرطين في هذا الاختيار الصغير فقط. لا يمكن تعميمه على باقي الحالات.";
+}
+function choose(){const d=groups[+el("group").value].data;el("joint").replaceChildren(...Object.keys(d).map(k=>new Option(names[k],k)));render()}
+el("group").replaceChildren(...groups.map((g,i)=>new Option(g.title,i)));el("group").onchange=choose;el("joint").onchange=render;choose();
+</script></html>

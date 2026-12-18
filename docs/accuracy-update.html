@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مدى | أثر المعايرة في دقة القياس</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#e9efef;color:#13324a;font:15px/1.75 "Segoe UI",Tahoma,Arial,sans-serif}
+article{width:min(210mm,100%);min-height:296mm;margin:22px auto;padding:14mm 15mm 20mm;position:relative;background:white;border-top:6px solid #096559}
+header,footer,.cards,.columns{display:flex;justify-content:space-between;gap:16px}
+header,footer{align-items:center;color:#436172;font-size:13px}
+header b{font-size:20px;color:#096559}
+footer{position:absolute;bottom:10mm;right:15mm;left:15mm;border-top:1px solid #c7d9d9;padding-top:6px}
+h1{font-size:31px;line-height:1.4;margin:18px 0 8px;letter-spacing:-.3px}
+h2{font-size:19px;margin:17px 0 5px;color:#086258}
+p{margin:5px 0 10px}
+.cards{margin:18px 0;gap:0;border-block:1px solid #a3c6c1;background:#eef8f6;padding:12px 0}
+.cards div{flex:1;text-align:center}.cards div+div{border-right:1px solid #bdd8d4}
+.cards b{display:block;color:#084d49;font:700 28px/1.3 Arial}.cards small{font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.55}
+td,th{padding:7px;border-bottom:1px solid #dbe5e7;text-align:center}
+td:first-child,th:first-child{text-align:right}td[dir=ltr]{font:14px/1.45 Arial;font-variant-numeric:tabular-nums}
+th{background:#183e54;color:white}tr:nth-child(even){background:#f2f6f7}
+a{color:#096559;text-underline-offset:3px}
+.note{background:#ffF7e7;padding:9px 15px;border-right:4px solid #c78020;margin:14px 0;color:#614715}
+.sub{font-size:13px;color:#406070;line-height:1.7}
+ul,ol{padding-inline-start:1.35em;margin:6px 0}
+li{margin:0 0 5px}.columns{gap:12px;align-items:flex-start;margin:16px 0 10px}
+.detail{font-size:13px}.detail td,.detail th{padding:4.4px 4px}
+.detail td[dir=ltr]{font-size:12px}.detail td:first-child{font-weight:500}
+#results td,#results th{padding-block:4px}
+#results .cards{margin:11px 0;padding:9px 0}
+#results h2{margin-top:10px}
+#results h1{margin-top:12px}
+#method{line-height:1.65}
+#method h2{margin-top:12px}
+nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:16px 8px 0}
+@media screen and (max-width:720px){body{font-size:14px}article{min-height:0;margin:12px auto;padding:14px 12px}footer{position:static;margin-top:18px}h1{font-size:24px}header,footer{font-size:11px;gap:4px}header b{font-size:15px}.cards b{font-size:22px}.cards small{font-size:11px}.columns{display:block}.detail+.detail{margin-top:10px}td,th{font-size:12px;padding:6px 3px}td[dir=ltr]{font-size:12px;white-space:nowrap}.note{font-size:13px}}
+@media print{body{background:#fff;print-color-adjust:exact}nav{display:none}article{margin:0;height:296mm;break-after:page}article:last-child{break-after:auto}}
+</style>
+<nav><a href="#results">النتائج</a><a href="#method">طريقة الاختبار</a><a href="#movements">الحركات الـ٤٤</a><a href="accuracy-readings.csv" download>تنزيل القراءات</a><a href="accuracy-update.pdf" download>نسخة PDF</a></nav>
+<article id="results">
+<header><b>مدى &nbsp; / &nbsp; دقة القياس</b><span>١٧ كانون الأول ٢٠٢٦ &nbsp; · &nbsp; نسخة بحثية</span></header>
+<h1>كيف تغيّرت دقّة قياس الزوايا؟</h1>
+<p>كان الفرق المطلق أقلّ من ٩ درجات لكل قراءة صدرت في هذه الجولة. اختبرنا الحركات الـ٤٤ في الجهتين بعلامات محاكاة، وفحصنا التتبّع التلقائي على خمس صور عامة ذات نقاط مرجعية.</p>
+<div class="cards"><div><small>القراءات المحسوبة</small><b dir="ltr">3,268</b></div><div><small>أكبر فرق مطلق</small><b dir="ltr">8.03°</b></div><div><small>فروق ٩° فأكثر</small><b dir="ltr">0</b></div></div>
+<h2>المقارنة مع الجولة السابقة وأثر المعايرة</h2>
+<table><thead><tr><th>الحالات</th><th>العدد</th><th>أكبر فرق قبل</th><th>أكبر فرق بعد</th><th>٩° فأكثر</th></tr></thead><tbody><tr><td>المجموعة الأصلية نفسها</td><td dir=ltr>324</td><td dir=ltr>14.61°</td><td dir=ltr>8.03°</td><td dir=ltr>17 → 0</td></tr><tr><td>ميل جانبي ٤٥° مع مربّع</td><td dir=ltr>66</td><td dir=ltr>9.80°</td><td dir=ltr>0.38°</td><td dir=ltr>24 → 0</td></tr><tr><td>دوران ١٢° مع خط عمودي</td><td dir=ltr>40</td><td dir=ltr>12.02°</td><td dir=ltr>0.29°</td><td dir=ltr>40 → 0</td></tr><tr><td>الميل والدوران معًا</td><td dir=ltr>1,208</td><td dir=ltr>24.29°</td><td dir=ltr>0.52°</td><td dir=ltr>204 → 0</td></tr></tbody></table>
+<p class="sub">في الصف الأول قارنّا نفس الحالات بين نسختين. زادت التغطية من ٣١٩ إلى ٣٢٤ قراءة، وانخفض متوسط الفرق المطلق من <bdi>4.53°</bdi> إلى <bdi>3.46°</bdi>. في الصفوف الأخرى استخدمنا نفس نقاط الإطار قبل المعايرة وبعدها.</p>
+<h2>التتبّع التلقائي على الصور المرجعية</h2>
+<table><thead><tr><th>ما فحصناه</th><th>القراءات</th><th>متوسط الفرق</th><th>المئين ٩٥</th><th>أكبر فرق</th></tr></thead><tbody><tr><td>مفاصل الإبهام</td><td dir=ltr>144</td><td dir=ltr>2.12°</td><td dir=ltr>5.00°</td><td dir=ltr>5.59°</td></tr><tr><td>مفاصل السبابة</td><td dir=ltr>216</td><td dir=ltr>2.16°</td><td dir=ltr>6.08°</td><td dir=ltr>7.35°</td></tr><tr><td>مفاصل الوسطى</td><td dir=ltr>54</td><td dir=ltr>0.99°</td><td dir=ltr>2.32°</td><td dir=ltr>2.32°</td></tr><tr><td>تبعيد الكتف وثني المرفق</td><td dir=ltr>144</td><td dir=ltr>4.90°</td><td dir=ltr>7.53°</td><td dir=ltr>8.03°</td></tr><tr><td>محور دوران الكتف</td><td dir=ltr>144</td><td dir=ltr>3.12°</td><td dir=ltr>6.37°</td><td dir=ltr>6.46°</td></tr><tr><td>محور الكبّ والاستلقاء</td><td dir=ltr>144</td><td dir=ltr>0.55°</td><td dir=ltr>1.63°</td><td dir=ltr>1.66°</td></tr></tbody></table>
+<p class="sub">كل الفروق مطلقة. يصف المئين ٩٥ حدًّا تقع عنده أو دونه ٩٥٪ من الفروق. فحص الدوران يتناول اتجاه الخط من المرفق إلى الرسغ أو بين قاعدتي الخنصر والسبابة في صورة ثابتة. لم تُقَس حركة مريض أثناء الدوران.</p>
+<div class="note"><strong>حدود النتيجة</strong><br>تمثل الأرقام حالات متكررة، وبعضها نسخ معكوسة أو مختلفة الإضاءة للصورة نفسها. استُخدمت المجموعة أثناء التحسين. يبقى إثبات فرق أقل من ٩° مع الجونيوميتر وثبات <bdi>ICC &gt; 0.75</bdi> بحاجة إلى دراسة سريرية مستقلة.</div>
+<footer><span>مدى حركة الطرف العلوي &nbsp; · &nbsp; اختبار برمجي</span><span>١ &nbsp; / &nbsp; ٣</span></footer>
+</article>
+<article id="method">
+<header><b>مدى &nbsp; / &nbsp; طريقة الاختبار</b><span>لا صور للمرضى ولا تشغيل لكاميرا الجهاز</span></header>
+<h1>كيف نستخدم المعايرة؟</h1>
+<ol>
+<li>ثبّت الكاميرا. ضع <a href="../public/calibration-square.pdf">مربّع المعايرة</a> في مستوى الحركة نفسه. تأكد أن الورقة مستوية وحافتها العليا أفقية، وأن المربّع كبير وواضح في الصورة.</li>
+<li>من المعاينة اختر «معايرة ميل الكاميرا». المس مراكز الزوايا بدءًا من أعلى اليسار، ثم أعلى اليمين، فأسفل اليمين، فأسفل اليسار. طبّق المعايرة وأبعد الورقة دون تحريك الكاميرا.</li>
+<li>لتصحيح دوران الصورة وحده، اختر «خط عمودي» وحدّد أعلى خط ثابت ثم أسفله. تظل زاوية بداية المريض محفوظة حتى لو كانت غير صفرية.</li>
+<li>أعد المعايرة إذا تحرّكت الكاميرا أو تغيّر مستوى الحركة. تُمسح المعايرة عند تبديل العدسة. لا تعالج هذه الطريقة خروج الطرف عن المستوى أو احتجاب المفصل.</li>
+</ol>
+<h2>مصدر القراءات</h2>
+<ul>
+<li><b>٨٤٦ مقارنة تلقائية</b> مع نقاط <a href="https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/tasks/testdata/vision/BUILD">أصول اختبار MediaPipe</a>. شملت صورة جسم وأربع صور يد، مع ثلاث درجات للحجم والإضاءة، وعكس أفقي وتكرارات. استخدمنا زاوية محسوبة من النقاط المنشورة لكل وضعية.</li>
+<li><b>٢٬٢٩٠ قراءة بعلامات اصطناعية</b> تشمل ٥٩٤ قراءة في ظروف تصوير متغيّرة، و٤٤٠ محاذية، و٤٠ بدوران الصورة، و١٬٢٠٨ تجمع الميل والدوران، و٨ محاولات متحرّكة من ٢٠° إلى ١٢٠° مع انقطاع التتبّع أو استمراره.</li>
+<li><b>١٣٢ قراءة لواجهة المرفق</b> على متصفحات الكمبيوتر ومحاكاة الهاتف، بالواجهتين الأمامية والخلفية وبالطرفين. أكبر فرق <bdi>0.10°</bdi>. نجح ٦٢ اختبار واجهة و٥٠ اختبار كود. تعذّر تشغيل ١٠ اختبارات بث اصطناعي على نسخة WebKit المتاحة.</li>
+</ul>
+<p class="note"><strong>تعذّر القياس في ٢٠٦ حالات</strong> من أصل ٣٬٤٧٤ حالة. كانت العلامات أصغر من حدّ الكشف في ٦٦ حالة، وغابت في ٦٦، وتكرّرت في ٦٦، وتطابقت النقاط في ٨. تظهر كلّها في <a href="accuracy-readings.csv">ملف البيانات</a> دون إسناد زاوية أو خطأ صفري إليها.</p>
+<h2>ما تغيّر في التحليل</h2>
+<p>وحّدنا اتجاه اليد قبل التتبّع، وأضفنا تقديرًا ثانيًا عند صغر اليد أو تداخل الأصابع، مع فحص تطابق الجهة والمعصم والعمق المقدّر. يستعين وضع <bdi>Full + Heavy</bdi> بتقديرين للجسم عند تطابقهما. لم ندرّب نموذجًا تشريحيًا على صور الاختبار لغياب مجموعة تدريب مستقلة بقياسات مرجعية مناسبة.</p>
+<h2>ما الذي يحتاج إلى اختبار ميداني؟</h2>
+<p>يبقى فحص كل حركة على مرضى مختلفين وبأجهزة عادية مع قياس مرجعي مستقل وتكرار المحاولة. ويجب فصل نتائج الحركة النشطة والسلبية والنشطة بمساعدة، وتسجيل احتجاب المفاصل بيد المعالج وحالات تعذّر القياس. لا تكفي هذه الجولة لاعتماد الموقع بديلًا للجونيوميتر.</p>
+<p class="sub">تفاصيل تقنية عن <a href="https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/web_js">تحديد نقاط اليد</a> و<a href="https://docs.opencv.org/4.x/d9/dab/tutorial_homography.html">تصحيح المنظور في مستوى واحد</a>. لا تثبت هذه المراجع الدقة السريرية لهذا التطبيق.</p>
+<footer><span>المعايرة &nbsp; · &nbsp; التتبّع &nbsp; · &nbsp; حالات الامتناع</span><span>٢ &nbsp; / &nbsp; ٣</span></footer>
+</article>
+<article id="movements">
+<header><b>مدى &nbsp; / &nbsp; تفصيل الحركات</b><span>علامات اصطناعية مع معايرة المربّع</span></header>
+<h1>أكبر فرق مطلق لكل جهة</h1>
+<p>اختبرنا ميلًا بمقدار <bdi>−35°</bdi> مع دوران <bdi>−12°</bdi> وميلًا بمقدار <bdi>45°</bdi> مع دوران <bdi>15°</bdi>. قرّبنا مواضع الزوايا إلى بكسلات وأزحناها حتى بكسلين على كل محور. بلغ متوسط الفرق <bdi>0.18°</bdi> وأقصاه <bdi>0.52°</bdi> بعد التصحيح.</p>
+<div class="columns"><table class="detail"><thead><tr><th>الحركة</th><th>عدد</th><th>يمين</th><th>يسار</th></tr></thead><tbody><tr><td>الكتف · الثني</td><td dir=ltr>44</td><td dir=ltr>0.43°</td><td dir=ltr>0.46°</td></tr><tr><td>الكتف · البسط</td><td dir=ltr>24</td><td dir=ltr>0.46°</td><td dir=ltr>0.43°</td></tr><tr><td>الكتف · التبعيد</td><td dir=ltr>44</td><td dir=ltr>0.46°</td><td dir=ltr>0.43°</td></tr><tr><td>الكتف · التقريب</td><td dir=ltr>24</td><td dir=ltr>0.43°</td><td dir=ltr>0.46°</td></tr><tr><td>الكتف · الدوران الداخلي</td><td dir=ltr>28</td><td dir=ltr>0.27°</td><td dir=ltr>0.26°</td></tr><tr><td>الكتف · الدوران الخارجي</td><td dir=ltr>28</td><td dir=ltr>0.26°</td><td dir=ltr>0.27°</td></tr><tr><td>الكتف · التبعيد الأفقي</td><td dir=ltr>24</td><td dir=ltr>0.47°</td><td dir=ltr>0.52°</td></tr><tr><td>الكتف · التقريب الأفقي</td><td dir=ltr>36</td><td dir=ltr>0.45°</td><td dir=ltr>0.49°</td></tr><tr><td>المرفق · الثني</td><td dir=ltr>40</td><td dir=ltr>0.43°</td><td dir=ltr>0.45°</td></tr><tr><td>المرفق · البسط</td><td dir=ltr>24</td><td dir=ltr>0.45°</td><td dir=ltr>0.43°</td></tr><tr><td>الساعد · الكبّ</td><td dir=ltr>28</td><td dir=ltr>0.27°</td><td dir=ltr>0.26°</td></tr><tr><td>الساعد · الاستلقاء</td><td dir=ltr>28</td><td dir=ltr>0.26°</td><td dir=ltr>0.27°</td></tr><tr><td>الرسغ · الثني</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>الرسغ · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الرسغ · الانحراف الزندي</td><td dir=ltr>24</td><td dir=ltr>0.46°</td><td dir=ltr>0.44°</td></tr><tr><td>الرسغ · الانحراف الكعبري</td><td dir=ltr>24</td><td dir=ltr>0.44°</td><td dir=ltr>0.46°</td></tr><tr><td>الإبهام MCP · الثني</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الإبهام MCP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>الإبهام IP · الثني</td><td dir=ltr>28</td><td dir=ltr>0.47°</td><td dir=ltr>0.52°</td></tr><tr><td>الإبهام IP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>السبابة MCP · الثني</td><td dir=ltr>28</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>السبابة MCP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr></tbody></table><table class="detail"><thead><tr><th>الحركة</th><th>عدد</th><th>يمين</th><th>يسار</th></tr></thead><tbody><tr><td>السبابة PIP · الثني</td><td dir=ltr>36</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>السبابة PIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>السبابة DIP · الثني</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>السبابة DIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الوسطى MCP · الثني</td><td dir=ltr>28</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>الوسطى MCP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الوسطى PIP · الثني</td><td dir=ltr>36</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>الوسطى PIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الوسطى DIP · الثني</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>الوسطى DIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>البنصر MCP · الثني</td><td dir=ltr>28</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>البنصر MCP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>البنصر PIP · الثني</td><td dir=ltr>36</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>البنصر PIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>البنصر DIP · الثني</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>البنصر DIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الخنصر MCP · الثني</td><td dir=ltr>28</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>الخنصر MCP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الخنصر PIP · الثني</td><td dir=ltr>36</td><td dir=ltr>0.45°</td><td dir=ltr>0.50°</td></tr><tr><td>الخنصر PIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr><tr><td>الخنصر DIP · الثني</td><td dir=ltr>24</td><td dir=ltr>0.41°</td><td dir=ltr>0.48°</td></tr><tr><td>الخنصر DIP · البسط</td><td dir=ltr>24</td><td dir=ltr>0.40°</td><td dir=ltr>0.49°</td></tr></tbody></table></div>
+<p class="sub">العدد يجمع الجهتين. شملت كل حركة زوايا هندسية من <bdi>−10°</bdi> حتى <bdi>80°</bdi> مع زوايا أعلى لبعض الحركات حتى <bdi>180°</bdi>. هذه مدخلات لاختبار الحساب، ولا تمثل مجالًا طبيعيًا أو هدفًا يُطلب من المريض بلوغه.</p>
+<p class="sub">في فحص حسابي منفصل لجميع حركات الأصابع الـ٢٨، أُضيف خطأ حتى بكسل واحد لكل إحداثي للمفصل وبكسلين لنقطة المعايرة. كان أكبر فرق <bdi>4.16°</bdi> في ١٬٣٤٤ حالة. لم تُضَف هذه الحالات إلى مجموع قراءات الفيديو. تغطية البنصر والخنصر هندسية فقط.</p>
+<footer><span>التتبّع بالعلامات والقلم &nbsp; · &nbsp; لليمين واليسار</span><span>٣ &nbsp; / &nbsp; ٣</span></footer>
+</article></html>

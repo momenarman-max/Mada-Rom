@@ -1,0 +1,756 @@
+{
+  "old": {
+    "attempts": 2514,
+    "valid": 1549,
+    "flagged": 1095,
+    "flagged_at_least9": 433,
+    "unflagged_at_least9": 121,
+    "worst_unflagged": 35.13762121272771,
+    "improved": 20,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 10.9314,
+      "median": 6.5236,
+      "maximum": 174.0532,
+      "below9": 991,
+      "p95": 34.074
+    },
+    "v9": {
+      "mean": 10.4125,
+      "median": 6.5091,
+      "maximum": 140.9542,
+      "below9": 995,
+      "p95": 32.3623
+    }
+  },
+  "development": {
+    "attempts": 1182,
+    "valid": 670,
+    "flagged": 532,
+    "flagged_at_least9": 249,
+    "unflagged_at_least9": 47,
+    "worst_unflagged": 50.50085949223808,
+    "improved": 6,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.2139,
+      "median": 7.9344,
+      "maximum": 80.3148,
+      "below9": 372,
+      "p95": 36.049
+    },
+    "v9": {
+      "mean": 11.0632,
+      "median": 7.8499,
+      "maximum": 80.3148,
+      "below9": 374,
+      "p95": 34.5999
+    }
+  },
+  "check": {
+    "attempts": 672,
+    "valid": 421,
+    "flagged": 362,
+    "flagged_at_least9": 174,
+    "unflagged_at_least9": 17,
+    "worst_unflagged": 33.019885687480155,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 14.2802,
+      "median": 8.2389,
+      "maximum": 150.2511,
+      "below9": 230,
+      "p95": 51.7178
+    },
+    "v9": {
+      "mean": 14.2802,
+      "median": 8.2389,
+      "maximum": 150.2511,
+      "below9": 230,
+      "p95": 51.7178
+    }
+  },
+  "final": {
+    "attempts": 690,
+    "valid": 415,
+    "flagged": 321,
+    "flagged_at_least9": 152,
+    "unflagged_at_least9": 41,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 13.7333,
+      "median": 8.1665,
+      "maximum": 159.2424,
+      "below9": 222,
+      "p95": 42.8083
+    },
+    "v9": {
+      "mean": 13.7333,
+      "median": 8.1665,
+      "maximum": 159.2424,
+      "below9": 222,
+      "p95": 42.8083
+    }
+  },
+  "extra": {
+    "attempts": 450,
+    "valid": 189,
+    "flagged": 169,
+    "flagged_at_least9": 71,
+    "unflagged_at_least9": 7,
+    "worst_unflagged": 28.696132222845563,
+    "improved": 4,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.5072,
+      "median": 6.8396,
+      "maximum": 170.3453,
+      "below9": 111,
+      "p95": 39.7936
+    },
+    "v9": {
+      "mean": 12.3143,
+      "median": 6.8396,
+      "maximum": 170.3453,
+      "below9": 111,
+      "p95": 35.9633
+    }
+  },
+  "reserved": {
+    "attempts": 1140,
+    "valid": 604,
+    "flagged": 490,
+    "flagged_at_least9": 223,
+    "unflagged_at_least9": 48,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 4,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 13.3496,
+      "median": 7.7388,
+      "maximum": 170.3453,
+      "below9": 333,
+      "p95": 42.3442
+    },
+    "v9": {
+      "mean": 13.2893,
+      "median": 7.7388,
+      "maximum": 170.3453,
+      "below9": 333,
+      "p95": 39.8043
+    }
+  },
+  "fresh": {
+    "attempts": 2994,
+    "valid": 1695,
+    "flagged": 1384,
+    "flagged_at_least9": 646,
+    "unflagged_at_least9": 112,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 10,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.7366,
+      "median": 7.9672,
+      "maximum": 170.3453,
+      "below9": 935,
+      "p95": 41.3635
+    },
+    "v9": {
+      "mean": 12.6555,
+      "median": 7.9481,
+      "maximum": 170.3453,
+      "below9": 937,
+      "p95": 39.8607
+    }
+  },
+  "all": {
+    "attempts": 5508,
+    "valid": 3244,
+    "flagged": 2479,
+    "flagged_at_least9": 1079,
+    "unflagged_at_least9": 233,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 30,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.8746,
+      "median": 7.1569,
+      "maximum": 174.0532,
+      "below9": 1926,
+      "p95": 38.2058
+    },
+    "v9": {
+      "mean": 11.5845,
+      "median": 7.1069,
+      "maximum": 170.3453,
+      "below9": 1932,
+      "p95": 36.4591
+    }
+  },
+  "old_body": {
+    "attempts": 594,
+    "valid": 494,
+    "flagged": 140,
+    "flagged_at_least9": 46,
+    "unflagged_at_least9": 88,
+    "worst_unflagged": 28.280270656787593,
+    "improved": 12,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 8.6408,
+      "median": 4.9771,
+      "maximum": 140.9542,
+      "below9": 358,
+      "p95": 23.9799
+    },
+    "v9": {
+      "mean": 8.1008,
+      "median": 4.9095,
+      "maximum": 140.9542,
+      "below9": 360,
+      "p95": 23.3869
+    }
+  },
+  "old_rotation": {
+    "attempts": 128,
+    "valid": 89,
+    "flagged": 19,
+    "flagged_at_least9": 9,
+    "unflagged_at_least9": 19,
+    "worst_unflagged": 29.11807074610067,
+    "improved": 5,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.4883,
+      "median": 5.8361,
+      "maximum": 174.0532,
+      "below9": 60,
+      "p95": 49.8117
+    },
+    "v9": {
+      "mean": 9.2411,
+      "median": 5.7145,
+      "maximum": 52.9534,
+      "below9": 61,
+      "p95": 37.0155
+    }
+  },
+  "old_thumb": {
+    "attempts": 256,
+    "valid": 150,
+    "flagged": 150,
+    "flagged_at_least9": 51,
+    "unflagged_at_least9": 0,
+    "worst_unflagged": null,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 9.1441,
+      "median": 6.7866,
+      "maximum": 48.2965,
+      "below9": 99,
+      "p95": 25.1641
+    },
+    "v9": {
+      "mean": 9.1441,
+      "median": 6.7866,
+      "maximum": 48.2965,
+      "below9": 99,
+      "p95": 25.1641
+    }
+  },
+  "old_fingers": {
+    "attempts": 1536,
+    "valid": 816,
+    "flagged": 786,
+    "flagged_at_least9": 327,
+    "unflagged_at_least9": 14,
+    "worst_unflagged": 35.13762121272771,
+    "improved": 3,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.586,
+      "median": 7.4696,
+      "maximum": 155.1258,
+      "below9": 474,
+      "p95": 40.4446
+    },
+    "v9": {
+      "mean": 12.173,
+      "median": 7.4634,
+      "maximum": 130.3112,
+      "below9": 475,
+      "p95": 39.1038
+    }
+  },
+  "old_joints": {
+    "attempts": 2188,
+    "valid": 1296,
+    "flagged": 1018,
+    "flagged_at_least9": 402,
+    "unflagged_at_least9": 89,
+    "worst_unflagged": 35.13762121272771,
+    "improved": 8,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.2957,
+      "median": 6.8951,
+      "maximum": 155.1258,
+      "below9": 803,
+      "p95": 35.1376
+    },
+    "v9": {
+      "mean": 10.9214,
+      "median": 6.8509,
+      "maximum": 140.9542,
+      "below9": 805,
+      "p95": 33.2304
+    }
+  },
+  "old_forearm_axis": {
+    "attempts": 198,
+    "valid": 164,
+    "flagged": 58,
+    "flagged_at_least9": 22,
+    "unflagged_at_least9": 13,
+    "worst_unflagged": 26.03034953090105,
+    "improved": 7,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 7.7508,
+      "median": 3.897,
+      "maximum": 122.1884,
+      "below9": 128,
+      "p95": 23.9943
+    },
+    "v9": {
+      "mean": 7.0266,
+      "median": 3.8296,
+      "maximum": 107.7159,
+      "below9": 129,
+      "p95": 23.3869
+    }
+  },
+  "old_pip": {
+    "attempts": 512,
+    "valid": 266,
+    "flagged": 266,
+    "flagged_at_least9": 114,
+    "unflagged_at_least9": 0,
+    "worst_unflagged": null,
+    "improved": 3,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 15.4828,
+      "median": 7.5719,
+      "maximum": 155.1258,
+      "below9": 151,
+      "p95": 61.4915
+    },
+    "v9": {
+      "mean": 14.2158,
+      "median": 7.4885,
+      "maximum": 130.3112,
+      "below9": 152,
+      "p95": 52.6023
+    }
+  },
+  "reserved_body": {
+    "attempts": 90,
+    "valid": 66,
+    "flagged": 8,
+    "flagged_at_least9": 8,
+    "unflagged_at_least9": 26,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 25.9158,
+      "median": 9.0883,
+      "maximum": 159.2424,
+      "below9": 32,
+      "p95": 127.1175
+    },
+    "v9": {
+      "mean": 25.9158,
+      "median": 9.0883,
+      "maximum": 159.2424,
+      "below9": 32,
+      "p95": 127.1175
+    }
+  },
+  "reserved_rotation": {
+    "attempts": 70,
+    "valid": 46,
+    "flagged": 8,
+    "flagged_at_least9": 8,
+    "unflagged_at_least9": 10,
+    "worst_unflagged": 33.22341926843524,
+    "improved": 4,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.1107,
+      "median": 6.6098,
+      "maximum": 78.6711,
+      "below9": 28,
+      "p95": 33.2234
+    },
+    "v9": {
+      "mean": 10.3181,
+      "median": 6.6098,
+      "maximum": 68.8673,
+      "below9": 28,
+      "p95": 33.2234
+    }
+  },
+  "reserved_thumb": {
+    "attempts": 140,
+    "valid": 78,
+    "flagged": 78,
+    "flagged_at_least9": 41,
+    "unflagged_at_least9": 0,
+    "worst_unflagged": null,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.2967,
+      "median": 9.4109,
+      "maximum": 52.6995,
+      "below9": 37,
+      "p95": 28.1414
+    },
+    "v9": {
+      "mean": 11.2967,
+      "median": 9.4109,
+      "maximum": 52.6995,
+      "below9": 37,
+      "p95": 28.1414
+    }
+  },
+  "reserved_fingers": {
+    "attempts": 840,
+    "valid": 414,
+    "flagged": 396,
+    "flagged_at_least9": 166,
+    "unflagged_at_least9": 12,
+    "worst_unflagged": 35.59825476194942,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.9819,
+      "median": 7.4321,
+      "maximum": 170.3453,
+      "below9": 236,
+      "p95": 35.5983
+    },
+    "v9": {
+      "mean": 11.9819,
+      "median": 7.4321,
+      "maximum": 170.3453,
+      "below9": 236,
+      "p95": 35.5983
+    }
+  },
+  "reserved_joints": {
+    "attempts": 1040,
+    "valid": 536,
+    "flagged": 478,
+    "flagged_at_least9": 211,
+    "unflagged_at_least9": 34,
+    "worst_unflagged": 127.11748340597478,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.9384,
+      "median": 7.9799,
+      "maximum": 170.3453,
+      "below9": 291,
+      "p95": 39.7936
+    },
+    "v9": {
+      "mean": 12.9384,
+      "median": 7.9799,
+      "maximum": 170.3453,
+      "below9": 291,
+      "p95": 39.7936
+    }
+  },
+  "reserved_forearm_axis": {
+    "attempts": 30,
+    "valid": 22,
+    "flagged": 4,
+    "flagged_at_least9": 4,
+    "unflagged_at_least9": 4,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 28.0494,
+      "median": 5.6121,
+      "maximum": 159.2424,
+      "below9": 14,
+      "p95": 153.8343
+    },
+    "v9": {
+      "mean": 28.0494,
+      "median": 5.6121,
+      "maximum": 159.2424,
+      "below9": 14,
+      "p95": 153.8343
+    }
+  },
+  "reserved_pip": {
+    "attempts": 280,
+    "valid": 132,
+    "flagged": 132,
+    "flagged_at_least9": 55,
+    "unflagged_at_least9": 0,
+    "worst_unflagged": null,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.4549,
+      "median": 6.7197,
+      "maximum": 170.3453,
+      "below9": 77,
+      "p95": 42.3442
+    },
+    "v9": {
+      "mean": 12.4549,
+      "median": 6.7197,
+      "maximum": 170.3453,
+      "below9": 77,
+      "p95": 42.3442
+    }
+  },
+  "fresh_body": {
+    "attempts": 264,
+    "valid": 192,
+    "flagged": 33,
+    "flagged_at_least9": 15,
+    "unflagged_at_least9": 50,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 3,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 14.3142,
+      "median": 4.3465,
+      "maximum": 159.2424,
+      "below9": 126,
+      "p95": 55.4304
+    },
+    "v9": {
+      "mean": 13.9078,
+      "median": 4.3465,
+      "maximum": 159.2424,
+      "below9": 127,
+      "p95": 55.4304
+    }
+  },
+  "fresh_rotation": {
+    "attempts": 182,
+    "valid": 131,
+    "flagged": 29,
+    "flagged_at_least9": 21,
+    "unflagged_at_least9": 29,
+    "worst_unflagged": 33.22341926843524,
+    "improved": 7,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 10.3122,
+      "median": 7.2604,
+      "maximum": 78.6711,
+      "below9": 80,
+      "p95": 28.2937
+    },
+    "v9": {
+      "mean": 9.8591,
+      "median": 7.0354,
+      "maximum": 68.8673,
+      "below9": 81,
+      "p95": 24.8527
+    }
+  },
+  "fresh_thumb": {
+    "attempts": 364,
+    "valid": 224,
+    "flagged": 224,
+    "flagged_at_least9": 112,
+    "unflagged_at_least9": 0,
+    "worst_unflagged": null,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 11.6528,
+      "median": 8.9242,
+      "maximum": 92.9735,
+      "below9": 112,
+      "p95": 29.9742
+    },
+    "v9": {
+      "mean": 11.6528,
+      "median": 8.9242,
+      "maximum": 92.9735,
+      "below9": 112,
+      "p95": 29.9742
+    }
+  },
+  "fresh_fingers": {
+    "attempts": 2184,
+    "valid": 1148,
+    "flagged": 1098,
+    "flagged_at_least9": 498,
+    "unflagged_at_least9": 33,
+    "worst_unflagged": 50.022008780243596,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.9608,
+      "median": 8.3377,
+      "maximum": 170.3453,
+      "below9": 617,
+      "p95": 39.9525
+    },
+    "v9": {
+      "mean": 12.9608,
+      "median": 8.3377,
+      "maximum": 170.3453,
+      "below9": 617,
+      "p95": 39.9525
+    }
+  },
+  "fresh_joints": {
+    "attempts": 2724,
+    "valid": 1500,
+    "flagged": 1344,
+    "flagged_at_least9": 619,
+    "unflagged_at_least9": 78,
+    "worst_unflagged": 127.11748340597478,
+    "improved": 2,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.9692,
+      "median": 8.2646,
+      "maximum": 170.3453,
+      "below9": 803,
+      "p95": 42.3442
+    },
+    "v9": {
+      "mean": 12.9288,
+      "median": 8.2646,
+      "maximum": 170.3453,
+      "below9": 803,
+      "p95": 41.3635
+    }
+  },
+  "fresh_forearm_axis": {
+    "attempts": 88,
+    "valid": 64,
+    "flagged": 11,
+    "flagged_at_least9": 6,
+    "unflagged_at_least9": 5,
+    "worst_unflagged": 159.24244401190185,
+    "improved": 1,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 12.2467,
+      "median": 1.9218,
+      "maximum": 159.2424,
+      "below9": 52,
+      "p95": 90.3287
+    },
+    "v9": {
+      "mean": 11.9746,
+      "median": 1.9218,
+      "maximum": 159.2424,
+      "below9": 53,
+      "p95": 90.3287
+    }
+  },
+  "fresh_pip": {
+    "attempts": 728,
+    "valid": 360,
+    "flagged": 360,
+    "flagged_at_least9": 167,
+    "unflagged_at_least9": 0,
+    "worst_unflagged": null,
+    "improved": 0,
+    "worse": 0,
+    "lost": 0,
+    "added": 0,
+    "v8": {
+      "mean": 13.7465,
+      "median": 8.0559,
+      "maximum": 170.3453,
+      "below9": 193,
+      "p95": 46.5182
+    },
+    "v9": {
+      "mean": 13.7465,
+      "median": 8.0559,
+      "maximum": 170.3453,
+      "below9": 193,
+      "p95": 46.5182
+    }
+  }
+}

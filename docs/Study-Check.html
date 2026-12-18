@@ -1,0 +1,164 @@
+<!doctype html>
+<html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>مدى • تدريب على تحليل القياسات</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1060px;padding:26px 20px 50px;background:#f3f7fa;color:#102d43;font:16px/1.7 Tahoma,Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;color:#07695f;font-weight:bold;border-bottom:1px solid #bad3db;padding-bottom:10px}
+h1{font-size:clamp(24px,5vw,34px);line-height:1.4;margin:22px 0 4px}h2{font-size:21px;color:#075958;margin:0 0 12px}p{margin:6px 0 12px}
+section,details{margin-top:18px;padding:21px;border:1px solid #cfdddf;border-radius:13px;background:white;break-inside:avoid}
+button,select{font:inherit;border-radius:7px;cursor:pointer;max-width:100%;padding:8px 15px;background:#edf6f6;color:#055550;border:1px solid #c1dcd7;font-weight:bold}
+button.primary{background:#006960;color:white;border-color:#006960}button:focus-visible,summary:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #c27f1c;outline-offset:2px}button:hover{border-color:#103d52}
+summary{color:#045e58;cursor:pointer;font-weight:bold}
+textarea{width:100%;font:15px/1.65 Consolas,monospace;border:1px solid #adbdcb;padding:12px;resize:vertical;min-height:175px;background:#f9fbfc;color:#17304a;white-space:pre;overflow:auto;display:block;border-radius:7px;margin:9px 0 15px}
+.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}#alert{color:#963c15;font-weight:bold;margin:12px 0 0}#alert:empty{margin:0}
+.mini{color:#375365;font-size:14px}
+dl{margin:12px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px}
+dl div{padding:9px 13px;background:#f0f7f7;border-radius:6px}dt{font-size:14px;color:#365660}dd{margin:0;font-size:21px;font-weight:bold;direction:ltr;text-align:right;color:#005d56}
+.risk{border-right:4px solid #a55114;background:#fff4e1;padding:8px 12px;color:#7e3b12}
+code,bdi{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+#results section{border-top:4px solid #0a7771}#results section.missing{border-top-color:#bf671e}
+@media(max-width:500px){body{padding:16px 12px}section,details{padding:14px}dl{grid-template-columns:1fr 1fr}dd{font-size:18px}header{font-size:14px}}
+@media print{body{background:white;font-size:12px}.entry,details,button{display:none}dd{font-size:15px}dl{grid-template-columns:repeat(4,1fr)}section{padding:10px}h2{font-size:16px}}
+</style></head><body>
+<header><span>مدى  /  دفتر البحث</span><span>تحليل محلي ببيانات وهمية</span></header>
+<h1>هل اتفقت القراءات؟ وهل تكرّرت؟</h1>
+<p>تمرين مستقل عن الموقع. يقارن كل محاولة بمرجعها، ويحسب ثبات قياسين متكررين للبرنامج لكل مجموعة. يبقى النص في الصفحة إلى حين مسحه أو إغلاقها. لا تُدخلي بيانات حقيقية.</p>
+<details><summary>ترتيب الأعمدة وأرقام الحركات</summary>
+<p>سطر واحد لكل حالة وهمية في المجموعة. اكتبي الرموز الإنجليزية والأرقام بنقطة عشرية، حتى منزلتين. افصلي القيم بفاصلة إنجليزية أو بعلامة تبويب من جدول. لا تضعي ملاحظات أو أسماء.</p>
+<ul>
+<li>رمز خيالي مثل <bdi>P001</bdi>، رقم الحركة، الجهة <bdi>R / L</bdi>، النمط <bdi>AROM / PROM / AAROM</bdi>.</li>
+<li>الطريقة <bdi>AUTO / MARKER / PENCIL</bdi>، رمز ظروف الجهاز مثل <bdi>D01</bdi>، رمز المعالج مثل <bdi>T01</bdi>. غيّري رمز الجهاز عند تغيير العدسة أو الإصدار أو المعايرة. لا تخلطي ظروفًا مختلفة.</li>
+<li>الجونيوميتر الأول ثم البرنامج الأول ثم الجونيوميتر الثاني ثم البرنامج الثاني، بالدرجات مع الإشارة وفق بروتوكول واحد.</li>
+<li>استخدمي <bdi>NA</bdi> للغياب، <bdi>OCC</bdi> للحجب، <bdi>TILT</bdi> للميل، <bdi>STOP</bdi> للتوقف. لن يُحسب الغياب صفرًا. احتفظي بسبب الفشل وملاحظات المحاولة في سجل منفصل.</li>
+</ul>
+<label for="catalog">اختاري الحركة لمعرفة رقمها </label><select id="catalog"><option>1 • الكتف · الثني</option><option>2 • الكتف · البسط</option><option>3 • الكتف · التبعيد</option><option>4 • الكتف · التقريب</option><option>5 • الكتف · الدوران الداخلي</option><option>6 • الكتف · الدوران الخارجي</option><option>7 • الكتف · التبعيد الأفقي</option><option>8 • الكتف · التقريب الأفقي</option><option>9 • المرفق والساعد · الثني</option><option>10 • المرفق والساعد · البسط</option><option>11 • المرفق والساعد · الكبّ</option><option>12 • المرفق والساعد · الاستلقاء</option><option>13 • الرسغ · الثني</option><option>14 • الرسغ · البسط</option><option>15 • الرسغ · الانحراف الزندي</option><option>16 • الرسغ · الانحراف الكعبري</option><option>17 • الإبهام MCP · الثني</option><option>18 • الإبهام MCP · البسط</option><option>19 • الإبهام IP · الثني</option><option>20 • الإبهام IP · البسط</option><option>21 • السبابة MCP · الثني</option><option>22 • السبابة MCP · البسط</option><option>23 • السبابة PIP · الثني</option><option>24 • السبابة PIP · البسط</option><option>25 • السبابة DIP · الثني</option><option>26 • السبابة DIP · البسط</option><option>27 • الوسطى MCP · الثني</option><option>28 • الوسطى MCP · البسط</option><option>29 • الوسطى PIP · الثني</option><option>30 • الوسطى PIP · البسط</option><option>31 • الوسطى DIP · الثني</option><option>32 • الوسطى DIP · البسط</option><option>33 • البنصر MCP · الثني</option><option>34 • البنصر MCP · البسط</option><option>35 • البنصر PIP · الثني</option><option>36 • البنصر PIP · البسط</option><option>37 • البنصر DIP · الثني</option><option>38 • البنصر DIP · البسط</option><option>39 • الخنصر MCP · الثني</option><option>40 • الخنصر MCP · البسط</option><option>41 • الخنصر PIP · الثني</option><option>42 • الخنصر PIP · البسط</option><option>43 • الخنصر DIP · الثني</option><option>44 • الخنصر DIP · البسط</option></select>
+</details>
+<section class="entry">
+<h2>جدول المحاولات</h2>
+<div class="row"><button id="example" type="button">تجربة مثال وهمي</button><button id="reset" type="button">مسح وإعادة القالب</button></div>
+<label for="data" class="mini">الصقي الجدول مع العناوين بالترتيب الظاهر</label>
+<textarea id="data" dir="ltr" spellcheck="false" autocomplete="off" autocorrect="off" wrap="off"></textarea>
+<div class="row"><button type="button" class="primary" id="run">حساب النتائج</button><button type="button" id="print" hidden>طباعة النتائج</button></div>
+<p id="alert" role="alert"></p>
+</section>
+<div id="results" aria-live="polite"></div>
+<details open><summary>حدود تفسير الأرقام</summary>
+<p>هدف المشروع فرق مطلق أصغر من ٩ درجات لكل قراءة مع مرجعها، ومعامل ثبات أكبر من ٠٫٧٥. تُحسب الفروق من البرنامج ناقص المرجع. تُحتسب المحاولتان في وصف الخطأ، ويُستخدم الزوج الأول فقط لوصف التحيّز وحدود الاتفاق التقريبية تفاديًا لعدّ المشارك مرتين فيها.</p>
+<p>يعتمد <bdi>ICC(A,1)</bdi> على نموذج ثنائي الاتجاه للاتفاق المطلق لقراءة مفردة، بتكرارين ثابتين للمعالج نفسه على حالات مستقلة. لا يُحسب عند غياب التباين أو نقص الأزواج. لا تعوّض هذه الأداة تقدير حجم العينة وفواصل الثقة أو مراجعة الافتراضات والقيم المفقودة من قِبل الإحصائي. لا تمنح النتائج اعتمادًا طبيًا.</p>
+</details>
+<script>
+"use strict";
+const byId=id=>document.getElementById(id);
+const header='code,movement,side,mode,method,device,therapist,ref1,web1,ref2,web2';
+const demo=[
+ 'P001,9,R,AROM,AUTO,D01,T01,42,40,41,42',
+ 'P002,9,R,AROM,AUTO,D01,T01,68,70,69,72',
+ 'P003,9,R,AROM,AUTO,D01,T01,103,100,103,102',
+ 'P004,9,R,AROM,AUTO,D01,T01,128,130,130,132',
+ 'P005,9,R,AROM,AUTO,D01,T01,71,80,77,OCC',
+ 'P001,21,L,PROM,MARKER,D02,T01,51,49,50,53',
+ 'P002,21,L,PROM,MARKER,D02,T01,75,74,72,70',
+ 'P003,21,L,PROM,MARKER,D02,T01,65,TILT,STOP,STOP'
+];
+const form=byId('data'),results=byId('results'),warning=byId('alert'),print=byId('print');
+const sum=arr=>arr.reduce((a,b)=>a+b,0);
+const mean=arr=>sum(arr)/arr.length;
+const square=n=>n*n;
+function icc(pair){
+ const n=pair.length;
+ if(n<2||[0,1].some(i=>pair.every(r=>r[i]===pair[0][i])))return null;
+ const row=pair.map(mean), avg=mean(row),col=[0,1].map(i=>mean(pair.map(r=>r[i])));
+ const msr=2*sum(row.map(a=>square(a-avg)))/(n-1);
+ const msc=n*sum(col.map(b=>square(b-avg)));
+ const mse=sum(pair.map((r,i)=>sum(r.map((x,j)=>square(x-row[i]-col[j]+avg)))))/(n-1);
+ const denom=msr+mse+2*(msc-mse)/n;
+ return denom>0?(msr-mse)/denom:null;
+}
+const parseValue=(x,fail)=>{
+ if(['NA','OCC','TILT','STOP'].includes(x))return null;
+ if(!/^-?\d{1,3}(?:\.\d{1,2})?$/.test(x)||Math.abs(Number(x))>360)fail('تحققي من الزوايا أو رمز غياب القراءة.');
+ return Math.round(Number(x)*100);
+};
+function parse(text){
+ const lines=text.trim().replaceAll('\r','').split('\n');
+ if(lines.length>10001)throw Error('الحد الأقصى عشرة آلاف سطر.');
+ const split=s=>s.split(/[,\t]/).map(x=>x.trim());
+ if(split(lines[0]).join(',')!==header)throw Error('راجعي أسماء الأعمدة وترتيبها من القالب.');
+ const groups=new Map();
+ for(const [i,s] of lines.entries()){
+   if(!i||!s.trim())continue;
+   const fail=why=>{throw Error('السطر '+(i+1)+' — '+why)};
+   const values=split(s.toUpperCase()),[code,id,side,mode,method,device,therapist]=values;
+   if(values.length!==11)fail('يلزم ١١ عمودًا.');
+   if(!/^P[0-9]{3,6}$/.test(code)||!/^[1-9]\d?$/.test(id)||+id>44||!['R','L'].includes(side)||!['AROM','PROM','AAROM'].includes(mode)||!['AUTO','PENCIL','MARKER'].includes(method)||!/^D\d{2,4}$/.test(device)||!/^T\d{2,4}$/.test(therapist))fail('راجعي رموز الحالة والحركة والجهة والنمط والطريقة والجهاز والمعالج.');
+   const k=values.slice(1,7).join('|');
+   if(!groups.has(k))groups.set(k,{codes:new Set(),pairs:[],errors:[],first:[],outside:new Set(),detected:0,missingRef:0});
+   const g=groups.get(k);
+   if(g.codes.has(code))fail('تكرر رمز الحالة في المجموعة نفسها. ضعي التكرارين في سطر واحد.');
+   g.codes.add(code);
+   const [r,a,t,b]=values.slice(7).map(x=>parseValue(x,fail));
+   if(a!==null&&b!==null)g.pairs.push([a,b]);
+   for(const [j,[ref,web]] of [[r,a],[t,b]].entries()){
+     if(web!==null)g.detected++;
+     if(ref===null)g.missingRef++;
+     if(web===null||ref===null)continue;
+     const diff=web-ref;
+     if(j===0)g.first.push(diff);
+     if(Math.abs(diff)>=900)g.outside.add(i+1);
+     g.errors.push(diff)
+   }
+ }
+ if(!groups.size)throw Error('أضيفي سطرًا وهميًا أو اختاري تجربة المثال.');
+ return groups;
+}
+function describe(g){
+ const n=g.codes.size*2, faults=g.errors.map(Math.abs), k=g.first.length;
+ const avg=k?mean(g.first):null;
+ const spread=k>1?1.96*Math.sqrt(sum(g.first.map(x=>square(x-avg)))/(k-1)):null;
+ return {n,comparable:faults.length,mae:faults.length?mean(faults):null,maximum:faults.length?Math.max(...faults):null,bad:faults.filter(y=>y>=900).length,
+  bias:avg,spread,stat:icc(g.pairs)};
+}
+function add(target,tag,word,style=''){
+ const element=document.createElement(tag);element.textContent=word;
+ if(style)element.className=style;
+ target.append(element);return element;
+}
+function render(key,g){
+ const [id,side,mode,method,d,t]=key.split('|'),s=describe(g),deg=v=>v===null?'—':(v/100).toFixed(2)+'°';
+ const box=add(results,'section','');
+ add(box,'h2',byId('catalog').options[+id-1].text+' · '+(side==='R'?'يمين':'يسار')+' · '+mode);
+ add(box,'div','الجهاز '+d+'   /   المعالج '+t+'   /   الطريقة '+method+'   /   الحالات '+g.codes.size,'mini');
+ const list=add(box,'dl','');
+ const item=(name,val)=>{const div=add(list,'div','');add(div,'dt',name);add(div,'dd',val)};
+ item('قراءات البرنامج',g.detected+' / '+s.n);item('مقارنات بمرجع',s.comparable+' / '+s.n);
+ item('متوسط الخطأ المطلق',deg(s.mae));item('أكبر خطأ مطلق',deg(s.maximum));
+ item('فروق ٩° أو أكثر',s.comparable?s.bad+' / '+s.comparable:'—');
+ item('أزواج الإعادة',g.pairs.length+' / '+g.codes.size);
+ item('الثبات ICC(A,1)',s.stat===null?'—':s.stat.toFixed(4));
+ item('تحيّز المحاولة الأولى',deg(s.bias));
+ if(s.spread!==null)item('حدود الاتفاق الأولى',deg(s.bias-s.spread)+' … '+deg(s.bias+s.spread));
+ add(box,'p','قراءات البرنامج الغائبة '+(s.n-g.detected)+'، والمراجع الغائبة '+g.missingRef+'، وعدد الحالات في تحليل المحاولة الأولى '+g.first.length+'.','mini');
+ const notes=[];
+ if(s.bad) notes.push('بلغ الفرق ٩ درجات أو أكثر في السطور '+Array.from(g.outside).slice(0,15).join('، ')+(g.outside.size>15?' وغيرها.':'.'));
+ if(s.comparable<s.n)notes.push('المقارنات غير مكتملة.');
+ if(s.stat===null)notes.push('تعذّر تقدير الثبات. تحقّقي من عدد التكرارات وتنوّعها.');
+ else if(s.stat<=.75)notes.push('تقدير الثبات لم يتجاوز ٠٫٧٥.');
+ if(notes.length){box.className='missing';add(box,'p',notes.join(' '),'risk')}
+ else add(box,'p','الأرقام الملاحظة ضمن هدفي المشروع في هذه العينة فقط. يلزم تقييم فواصل الثقة والتغطية قبل أي استنتاج.');
+}
+function clearResults(){results.replaceChildren();warning.textContent='';print.hidden=true}
+function run(){
+ clearResults();
+ try{const groups=parse(form.value);for(const [key,g] of groups)render(key,g);print.hidden=false}
+ catch(e){clearResults();warning.textContent=e.message}
+}
+form.addEventListener('input',clearResults);
+byId('run').onclick=run;
+byId('reset').onclick=()=>{clearResults();form.value=header+'\n';form.focus()};
+byId('example').onclick=()=>{if(form.value.trim()!==header&&!confirm('استبدال الجدول بالمثال الوهمي؟'))return;form.value=[header,...demo].join('\n');run()};
+byId('print').onclick=()=>window.print();
+window.addEventListener('pagehide',()=>{form.value=header+'\n';clearResults()});
+form.value=header+'\n';
+</script></body></html>

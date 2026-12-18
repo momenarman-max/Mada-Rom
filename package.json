@@ -1,0 +1,41 @@
+{
+  "name": "mada-rom",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/assets.mjs && next dev --webpack",
+    "build": "node scripts/assets.mjs && next build --webpack",
+    "start": "next start",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "test:camera": "node scripts/assets.mjs && node scripts/check-camera.mjs",
+    "test:coverage": "node --import tsx --experimental-test-coverage --test-coverage-include=\"lib/**/*.ts\" --test-coverage-include=\"lib/*.ts\" --test-coverage-include=\"app/api/**/*.ts\" --test tests/*.test.ts",
+    "lint": "biome lint app components lib scripts tests playwright.config.ts --diagnostic-level=error"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/ibm-plex-sans-arabic": "5.3.1",
+    "@mediapipe/tasks-vision": "1.4.0",
+    "lucide-react": "1.92.0",
+    "next": "16.5.2",
+    "postgres": "^3.4.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "xlsx": "npm:@e965/xlsx@^0.20.3"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.62.1",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=24.7"
+  }
+}

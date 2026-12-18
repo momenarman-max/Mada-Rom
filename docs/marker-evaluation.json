@@ -1,0 +1,38 @@
+{
+  "architecture": [
+    6,
+    48,
+    48,
+    48,
+    32,
+    24,
+    16,
+    4
+  ],
+  "split_sizes": [
+    180000,
+    30000,
+    80000
+  ],
+  "validation_loss": 0.0010077435290440917,
+  "epoch": 5,
+  "confidence_threshold": 0.95,
+  "scores": {
+    "baseline": {
+      "correct_marker": 0.7968855281874673,
+      "background_false_positive": 0.03846828119912845,
+      "wrong_colour": 0.0
+    },
+    "lower_threshold": {
+      "correct_marker": 0.9991764617803399,
+      "background_false_positive": 0.05665055473465401,
+      "wrong_colour": 0.0
+    },
+    "neural": {
+      "correct_marker": 0.9969803598612463,
+      "background_false_positive": 0.00027548899296250844,
+      "wrong_colour": 0.0
+    }
+  },
+  "sha256": "e19e68be2252462e5cd6c682b8b7774a85c48dc9d0d4f44813052bd9837cf79d"
+}
